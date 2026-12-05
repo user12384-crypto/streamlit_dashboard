@@ -32,8 +32,8 @@ https://appdashboard-lsneuj3crdinnkmfzwamsa.streamlit.app/
 1. Instala Python 3.10 o superior.
 2. Clona el repositorio y entra a la carpeta:
    ```bash
-   git clone 
-   cd 
+   git clone https://github.com/user12384-crypto/streamlit_dashboard
+   cd streamlit_dashboard
    ```
 3. Instala las librerías:
    ```bash
