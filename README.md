@@ -12,7 +12,7 @@ El tablero no hace un análisis nuevo: comunica el mismo EDA a una audiencia no 
 
 ## Captura del dashboard
 
-![Captura del dashboard](captura%20dashboard.png)
+![Captura del dashboard](captura_dashboard.png)
 
 ## Dashboard publicado
 
