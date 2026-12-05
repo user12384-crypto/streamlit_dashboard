@@ -16,6 +16,7 @@ El tablero no hace un análisis nuevo: comunica el mismo EDA a una audiencia no 
 
 ## Dashboard publicado
 
+https://appdashboard-lsneuj3crdinnkmfzwamsa.streamlit.app/
 
 
 ## Hallazgos principales
